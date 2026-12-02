@@ -1,0 +1,6 @@
+{
+  "name": "ivory-clay",
+  "owner": { "name": "Artisan-Asad" },
+  "metadata": { "description": "Ivory & Clay, a color theme for the Claude desktop app." },
+  "plugins": [{ "name": "ivory-clay", "source": "./" }]
+}

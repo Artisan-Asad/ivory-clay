@@ -1,0 +1,7 @@
+{
+  "name": "ivory-clay",
+  "version": "0.1.0",
+  "description": "Ivory, slate and clay colors from the anthropic.com palette, in light and dark, with no fixed background.",
+  "author": { "name": "Artisan-Asad" },
+  "license": "MIT"
+}
